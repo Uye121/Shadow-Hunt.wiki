@@ -17,15 +17,6 @@ Game Design Document
 
 ---
 
-![](https://scontent.xx.fbcdn.net/v/t34.0-12/13664673_1055419371211907_474762823_n.jpg?oh=35b47ce107331d27652fcbf2155dc86b&oe=578A3D7C)
-![](https://scontent.xx.fbcdn.net/v/t34.0-12/13643998_1055419434545234_1530059757_n.jpg?oh=be9126cf8ed940f759987e849f61c16b&oe=578A2C1D)
-![](https://scontent.xx.fbcdn.net/v/t34.0-12/13644335_1055419447878566_886543746_n.jpg?oh=cc3daef81f444afd9d8fd98332c496c7&oe=578A984C)
-![](https://scontent.xx.fbcdn.net/v/t34.0-12/13664617_1055419474545230_1030735588_n.jpg?oh=8075a23efc553666caae314c56eda014&oe=578AAB58)
-![](https://scontent.xx.fbcdn.net/v/t34.0-12/13644187_1055419507878560_1254203352_n.jpg?oh=bc7c2fe02bcfd218628450003c0ba046&oe=578A76D0)
-![](https://scontent.xx.fbcdn.net/v/t34.0-12/13649434_1055419531211891_1664809302_n.jpg?oh=96cd8368ff8e0e4daae9a52177c14f68&oe=578AAE54)
-![](https://scontent.xx.fbcdn.net/v/t34.0-12/13643975_1055419561211888_368687654_n.jpg?oh=9d8a34c1d2f50aaf88dd7d945016ac6b&oe=578AA1EA)
-![](https://scontent.xx.fbcdn.net/v/t34.0-12/13664377_1055419657878545_522712556_n.jpg?oh=0b5f5abebb13b85bbecb44165a38a8cf&oe=578A9000)
-
 ### Game Design
 
 #### Objective
