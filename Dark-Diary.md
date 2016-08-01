@@ -93,20 +93,20 @@ _finishing a playable build_
 * ~~Slow down camera and light speed~~
 * ~~Add main menu effects~~
 * Implement music control
-* Implement different level(s)
+* ~~Implement different level(s)~~
 * ~~Modify arts~~
 * ~~Test for bugs/ break the game~~
 * ~~Debug~~
 
 #### Week 3
-* Continue with implementing levels
+* ~~Continue with implementing levels~~
 * Polish the game
-* Polish levels other than level 1/tutorial
+* ~~Polish levels other than level 1/tutorial~~
 * Add more artworks
 * Add stories
 * Implement music control
-* Have self/others to test the game
-* Debug
+* ~~Have self/others to test the game~~
+* ~~Debug~~
 
 #### Week 4
 * Add effects
