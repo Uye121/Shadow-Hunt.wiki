@@ -102,21 +102,20 @@ _finishing a playable build_
 * ~~Continue with implementing levels~~
 * Polish the game
 * ~~Polish levels other than level 1/tutorial~~
-* Add more artworks
-* Add stories
+* ~~Add more artworks~~
 * Implement music control
 * ~~Have self/others to test the game~~
 * ~~Debug~~
 
 #### Week 4
-* Add effects
-* Add the journal scene and the pages and stories
-* More testing
-* Debug
+* ~~Add effects~~
+* ~~Add the journal scene and the pages and stories~~
+* ~~More testing~~
+* ~~Debug~~
 
 #### Week 5
 _submitting to the App Store_
-* Final testing for bugs
-* Debug
+* ~~Final testing for bugs~~
+* ~~Debug~~
 
 [Back to top ^](#)
