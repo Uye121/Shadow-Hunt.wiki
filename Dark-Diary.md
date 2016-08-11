@@ -28,10 +28,10 @@ Single player objective game where player have to find the specified amount of j
 Currently there will be only one level.
 
 Future levels:
-* Obstacles
+* ~~Obstacles~~
 * Weather (fog, rain, etc)
-* Dimmer light
-* Time pass faster
+* ~~Dimmer light~~
+* ~~Time pass faster~~
 * Pages more hidden
 * Fake journal pages that make time pass faster
 
