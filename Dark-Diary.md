@@ -34,6 +34,8 @@ Future levels:
 * ~~Time pass faster~~
 * Pages more hidden
 * Fake journal pages that make time pass faster
+* ~~Add killer~~
+* Add confusing elements
 
 [Back to top ^](#)
 
