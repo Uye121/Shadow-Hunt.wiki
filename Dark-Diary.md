@@ -8,7 +8,7 @@ Game Design Document
     * [Scenes](#scenes)
     * [Controls/Input](#controlsinput)
     * [Classes](#classessks)
-  * [Task To Do](#task to do)
+  * [Task To Do](#task-to-do)
   * [MVP Milestones](#mvp-milestones)
     * [Week 1](#week-1)
     * [Week 2](#week-2)
