@@ -8,8 +8,8 @@ Game Design Document
     * [Scenes](#scenes)
     * [Controls/Input](#controlsinput)
     * [Classes](#classessks)
+  * [Task To Do](#task to do)
   * [MVP Milestones](#mvp-milestones)
-  * [Task to do](#task to do)
     * [Week 1](#week-1)
     * [Week 2](#week-2)
     * [Week 3](#week-3)
@@ -72,7 +72,7 @@ Use touch to control an SKNode to illuminate nearby areas.
 
 ---
 
-### Task to do
+### Task To Do
 * Considering removing the random boxes because players will either collect all of them or not collect at all
 * Objectives other than running away from the killer and collecting pages
 * Find exit or something similar
